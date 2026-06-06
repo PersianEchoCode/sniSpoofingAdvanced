@@ -1,1 +1,0 @@
-vless://e277ac9b-3225-4381-a9fb-3585419f7142@127.0.0.1:40443?security=tls&sni=35cdnws.frnstatic.info&alpn=http/1.1&fp=firefox&type=ws&path=/35cdnws&host=35cdnws.frnstatic.info&encryption=none#**Server
