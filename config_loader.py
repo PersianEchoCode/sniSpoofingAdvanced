@@ -388,7 +388,7 @@ def load_config():
         "FAKE_SNI": "",
         "VERIFIED_LIST": [],
         "COMMUNITY_DOMAINS_URLS": [
-            "https://raw.githubusercontent.com/therealaleph/sni-spoofing-rust/refs/heads/main/data/scan-snis.txt"
+            "https://raw.githubusercontent.com/PersianEchoCode/sniSpoofingAdvanced/refs/heads/main/domains.txt"
         ],
         "LOG_LANGUAGE": "en",
         "SCAN_RETRY_DELAY_SECONDS": 60,
